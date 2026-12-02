@@ -1,0 +1,8 @@
+{
+  "appId": "com.hood.music",
+  "appName": "HOOD Music",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}
